@@ -1,0 +1,10 @@
+# .flake8 configuration
+[flake8]
+max-line-length = 79
+exclude = venv,.git,__pycache__,.pytest_cache
+# Ignore unused imports in files with TODOs since they're needed for implementation
+per-file-ignores =
+    monster_controller_extended.py:F401
+    battles_controller_extended.py:F401
+    test_monster_controller_extended.py:F401
+    test_battles_controller_extended.py:F401
